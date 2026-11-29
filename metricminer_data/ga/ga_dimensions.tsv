@@ -2127,6 +2127,7 @@ AnVIL Book: AnVIL Demos	21	11	2025	China	hutchdatascience.org/AnVIL_Demos/scale-
 AnVIL Book: AnVIL Demos	21	11	2025	China	hutchdatascience.org/AnVIL_Demos/scale-with-workflows-preparation.html
 AnVIL Book: AnVIL Demos	21	11	2025	China	hutchdatascience.org/AnVIL_Demos/what-is-anvil-overview.html
 AnVIL Book: AnVIL Demos	21	11	2026	Iraq	hutchdatascience.org/AnVIL_Demos/instructor-guide.html
+AnVIL Book: AnVIL Demos	21	11	2026	Singapore	hutchdatascience.org/AnVIL_Demos/what-is-anvil-overview.html
 AnVIL Book: AnVIL Demos	21	12	2023	United States	hutchdatascience.org/AnVIL_Demos/create-workflows-with-galaxy-exercises.html
 AnVIL Book: AnVIL Demos	21	12	2023	United States	hutchdatascience.org/AnVIL_Demos/scale-with-workflows-exercises.html
 AnVIL Book: AnVIL Demos	21	12	2023	United States	hutchdatascience.org/AnVIL_Demos/scale-with-workflows-instructor-guide.html
@@ -2345,6 +2346,7 @@ AnVIL Book: AnVIL Demos	25	11	2025	Bangladesh	hutchdatascience.org/AnVIL_Demos/s
 AnVIL Book: AnVIL Demos	25	11	2025	China	hutchdatascience.org/AnVIL_Demos/scale-with-workflows-exercises.html
 AnVIL Book: AnVIL Demos	25	11	2025	Singapore	hutchdatascience.org/AnVIL_Demos/single-cell-with-bioconductor-overview.html
 AnVIL Book: AnVIL Demos	25	11	2025	Uruguay	hutchdatascience.org/AnVIL_Demos/scale-with-workflows-exercises.html
+AnVIL Book: AnVIL Demos	25	11	2026	Singapore	hutchdatascience.org/AnVIL_Demos/index.html
 AnVIL Book: AnVIL Demos	26	01	2026	China	hutchdatascience.org/AnVIL_Demos/
 AnVIL Book: AnVIL Demos	26	01	2026	China	hutchdatascience.org/AnVIL_Demos/human-genetic-variation-in-mage-exercises.html
 AnVIL Book: AnVIL Demos	26	01	2026	China	hutchdatascience.org/AnVIL_Demos/single-cell-with-bioconductor-overview.html
@@ -2519,6 +2521,7 @@ AnVIL Book: AnVIL Demos	27	08	2026	United States	hutchdatascience.org/AnVIL_Demo
 AnVIL Book: AnVIL Demos	27	10	2023	United States	hutchdatascience.org/AnVIL_Demos/
 AnVIL Book: AnVIL Demos	27	11	2023	United States	hutchdatascience.org/AnVIL_Demos/index.html
 AnVIL Book: AnVIL Demos	27	11	2025	China	hutchdatascience.org/AnVIL_Demos/single-cell-with-bioconductor-exercises.html
+AnVIL Book: AnVIL Demos	27	11	2026	Singapore	hutchdatascience.org/AnVIL_Demos/
 AnVIL Book: AnVIL Demos	27	12	2025	China	hutchdatascience.org/AnVIL_Demos/
 AnVIL Book: AnVIL Demos	27	12	2025	China	hutchdatascience.org/AnVIL_Demos/single-cell-with-bioconductor-overview.html
 AnVIL Book: AnVIL Demos	28	02	2026	China	hutchdatascience.org/AnVIL_Demos/run-tool-with-galaxy-getting-started.html
@@ -9029,6 +9032,22 @@ AnVIL Book: Getting Started	22	11	2025	China	jhudatascience.org/AnVIL_Book_Getti
 AnVIL Book: Getting Started	22	11	2025	Singapore	jhudatascience.org/AnVIL_Book_Getting_Started/galaxy-step-by-step-guide.html
 AnVIL Book: Getting Started	22	11	2025	Singapore	jhudatascience.org/AnVIL_Book_Getting_Started/overview-videos.html
 AnVIL Book: Getting Started	22	11	2025	Switzerland	jhudatascience.org/AnVIL_Book_Getting_Started/index.html
+AnVIL Book: Getting Started	22	11	2026	(not set)	jhudatascience.org/AnVIL_Book_Getting_Started/step-5-set-budgets-and-alerts.html
+AnVIL Book: Getting Started	22	11	2026	Nepal	jhudatascience.org/AnVIL_Book_Getting_Started/consortia.html
+AnVIL Book: Getting Started	22	11	2026	Nepal	jhudatascience.org/AnVIL_Book_Getting_Started/data-analysts.html
+AnVIL Book: Getting Started	22	11	2026	Nepal	jhudatascience.org/AnVIL_Book_Getting_Started/data.html
+AnVIL Book: Getting Started	22	11	2026	Nepal	jhudatascience.org/AnVIL_Book_Getting_Started/galaxy.html
+AnVIL Book: Getting Started	22	11	2026	Nepal	jhudatascience.org/AnVIL_Book_Getting_Started/index.html
+AnVIL Book: Getting Started	22	11	2026	Nepal	jhudatascience.org/AnVIL_Book_Getting_Started/introduction.html
+AnVIL Book: Getting Started	22	11	2026	Nepal	jhudatascience.org/AnVIL_Book_Getting_Started/jupyter-notebook.html
+AnVIL Book: Getting Started	22	11	2026	Nepal	jhudatascience.org/AnVIL_Book_Getting_Started/pis-and-lab-managers.html
+AnVIL Book: Getting Started	22	11	2026	Nepal	jhudatascience.org/AnVIL_Book_Getting_Started/rstudio.html
+AnVIL Book: Getting Started	22	11	2026	Nepal	jhudatascience.org/AnVIL_Book_Getting_Started/why-use-anvil.html
+AnVIL Book: Getting Started	22	11	2026	Nepal	jhudatascience.org/AnVIL_Book_Getting_Started/workflows.html
+AnVIL Book: Getting Started	22	11	2026	Nepal	jhudatascience.org/AnVIL_Book_Getting_Started/workspaces.html
+AnVIL Book: Getting Started	22	11	2026	Singapore	jhudatascience.org/AnVIL_Book_Getting_Started/workflows.html
+AnVIL Book: Getting Started	22	11	2026	United States	jhudatascience.org/AnVIL_Book_Getting_Started/index.html
+AnVIL Book: Getting Started	22	11	2026	United States	jhudatascience.org/AnVIL_Book_Getting_Started/workflows.html
 AnVIL Book: Getting Started	22	12	2023	United States	jhudatascience.org/AnVIL_Book_Getting_Started/index.html
 AnVIL Book: Getting Started	22	12	2023	United States	jhudatascience.org/AnVIL_Book_Getting_Started/overview-pis.html.
 AnVIL Book: Getting Started	22	12	2025	China	jhudatascience.org/AnVIL_Book_Getting_Started/overview-videos.html
@@ -9258,6 +9277,10 @@ AnVIL Book: Getting Started	23	10	2026	Singapore	jhudatascience.org/AnVIL_Book_G
 AnVIL Book: Getting Started	23	10	2026	United States	jhudatascience.org/AnVIL_Book_Getting_Started/consortia.html
 AnVIL Book: Getting Started	23	10	2026	United States	jhudatascience.org/AnVIL_Book_Getting_Started/index.html
 AnVIL Book: Getting Started	23	11	2025	United States	jhudatascience.org/AnVIL_Book_Getting_Started/index.html
+AnVIL Book: Getting Started	23	11	2026	(not set)	jhudatascience.org/AnVIL_Book_Getting_Started/step-5-set-budgets-and-alerts.html
+AnVIL Book: Getting Started	23	11	2026	United States	jhudatascience.org/AnVIL_Book_Getting_Started/data-analysts.html
+AnVIL Book: Getting Started	23	11	2026	United States	jhudatascience.org/AnVIL_Book_Getting_Started/index.html
+AnVIL Book: Getting Started	23	11	2026	United States	jhudatascience.org/AnVIL_Book_Getting_Started/workflows.html
 AnVIL Book: Getting Started	23	12	2023	United States	jhudatascience.org/AnVIL_Book_Getting_Started/index.html
 AnVIL Book: Getting Started	24	01	2024	United Kingdom	jhudatascience.org/AnVIL_Book_Getting_Started/clone-workspace.html
 AnVIL Book: Getting Started	24	01	2026	China	jhudatascience.org/AnVIL_Book_Getting_Started/overview-videos.html
@@ -9547,6 +9570,8 @@ AnVIL Book: Getting Started	24	11	2025	Singapore	jhudatascience.org/AnVIL_Book_G
 AnVIL Book: Getting Started	24	11	2025	Singapore	jhudatascience.org/AnVIL_Book_Getting_Started/rstudio.html
 AnVIL Book: Getting Started	24	11	2025	United States	jhudatascience.org/AnVIL_Book_Getting_Started/clone-workspace.html
 AnVIL Book: Getting Started	24	11	2025	United States	jhudatascience.org/AnVIL_Book_Getting_Started/galaxy.html
+AnVIL Book: Getting Started	24	11	2026	United Kingdom	jhudatascience.org/AnVIL_Book_Getting_Started/index.html
+AnVIL Book: Getting Started	24	11	2026	United States	jhudatascience.org/AnVIL_Book_Getting_Started/index.html
 AnVIL Book: Getting Started	24	12	2024	(not set)	jhudatascience.org/AnVIL_Book_Getting_Started/step-6-add-users-and-workspaces.html
 AnVIL Book: Getting Started	24	12	2024	India	jhudatascience.org/AnVIL_Book_Getting_Started/step-4-create-terra-billing-projects.html
 AnVIL Book: Getting Started	24	12	2024	India	jhudatascience.org/AnVIL_Book_Getting_Started/step-5-set-budgets-and-alerts.html
@@ -9862,6 +9887,9 @@ AnVIL Book: Getting Started	25	11	2025	Singapore	jhudatascience.org/AnVIL_Book_G
 AnVIL Book: Getting Started	25	11	2025	United States	jhudatascience.org/AnVIL_Book_Getting_Started/clone-workspace.html
 AnVIL Book: Getting Started	25	11	2025	United States	jhudatascience.org/AnVIL_Book_Getting_Started/consortia.html
 AnVIL Book: Getting Started	25	11	2025	United States	jhudatascience.org/AnVIL_Book_Getting_Started/index.html
+AnVIL Book: Getting Started	25	11	2026	Brazil	jhudatascience.org/AnVIL_Book_Getting_Started/index.html
+AnVIL Book: Getting Started	25	11	2026	United Kingdom	jhudatascience.org/AnVIL_Book_Getting_Started/index.html
+AnVIL Book: Getting Started	25	11	2026	United States	jhudatascience.org/AnVIL_Book_Getting_Started/index.html
 AnVIL Book: Getting Started	25	12	2025	China	jhudatascience.org/AnVIL_Book_Getting_Started/overview-videos.html
 AnVIL Book: Getting Started	25	12	2025	Singapore	jhudatascience.org/AnVIL_Book_Getting_Started/pis-and-lab-managers.html
 AnVIL Book: Getting Started	26	01	2024	Netherlands	jhudatascience.org/AnVIL_Book_Getting_Started/index.html
@@ -10523,6 +10551,8 @@ AnVIL Book: Getting Started	28	11	2025	China	jhudatascience.org/AnVIL_Book_Getti
 AnVIL Book: Getting Started	28	11	2025	Singapore	jhudatascience.org/AnVIL_Book_Getting_Started/access-your-workspaces.html
 AnVIL Book: Getting Started	28	11	2025	Singapore	jhudatascience.org/AnVIL_Book_Getting_Started/consortia-wrap-up.html
 AnVIL Book: Getting Started	28	11	2025	Singapore	jhudatascience.org/AnVIL_Book_Getting_Started/step-2-set-up-terra.html
+AnVIL Book: Getting Started	28	11	2026	Singapore	jhudatascience.org/AnVIL_Book_Getting_Started/rstudio-step-by-step-guide.html
+AnVIL Book: Getting Started	28	11	2026	United Kingdom	jhudatascience.org/AnVIL_Book_Getting_Started/index.html
 AnVIL Book: Getting Started	28	12	2023	United States	jhudatascience.org/AnVIL_Book_Getting_Started/index.html
 AnVIL Book: Getting Started	28	12	2025	China	jhudatascience.org/AnVIL_Book_Getting_Started/create-a-new-workspace-1.html
 AnVIL Book: Getting Started	28	12	2025	China	jhudatascience.org/AnVIL_Book_Getting_Started/overview-videos.html
@@ -12058,6 +12088,7 @@ AnVIL Book: Instructor Guide	23	09	2026	United States	jhudatascience.org/AnVIL_B
 AnVIL Book: Instructor Guide	23	09	2026	United States	jhudatascience.org/AnVIL_Book_Instructor_Guide/terra-billing-projects.html
 AnVIL Book: Instructor Guide	23	10	2026	Singapore	jhudatascience.org/AnVIL_Book_Instructor_Guide/run-class.html
 AnVIL Book: Instructor Guide	23	11	2025	China	jhudatascience.org/AnVIL_Book_Instructor_Guide/shutting-down.html
+AnVIL Book: Instructor Guide	23	11	2026	Singapore	jhudatascience.org/AnVIL_Book_Instructor_Guide/student-clone-workspace.html
 AnVIL Book: Instructor Guide	24	01	2026	China	jhudatascience.org/AnVIL_Book_Instructor_Guide/
 AnVIL Book: Instructor Guide	24	01	2026	China	jhudatascience.org/AnVIL_Book_Instructor_Guide/about-the-authors.html
 AnVIL Book: Instructor Guide	24	02	2025	Brazil	jhudatascience.org/AnVIL_Book_Instructor_Guide/introduction.html
@@ -12192,6 +12223,7 @@ AnVIL Book: Instructor Guide	27	06	2026	Singapore	jhudatascience.org/AnVIL_Book_
 AnVIL Book: Instructor Guide	27	07	2026	United States	jhudatascience.org/AnVIL_Book_Instructor_Guide/google-billing-account.html
 AnVIL Book: Instructor Guide	27	08	2026	Singapore	jhudatascience.org/AnVIL_Book_Instructor_Guide/
 AnVIL Book: Instructor Guide	27	10	2023	United States	jhudatascience.org/AnVIL_Book_Instructor_Guide/
+AnVIL Book: Instructor Guide	27	11	2026	South Korea	jhudatascience.org/AnVIL_Book_Instructor_Guide/google-billing-account.html?hl=ko-KR
 AnVIL Book: Instructor Guide	28	01	2026	China	jhudatascience.org/AnVIL_Book_Instructor_Guide/
 AnVIL Book: Instructor Guide	28	02	2026	China	jhudatascience.org/AnVIL_Book_Instructor_Guide/about-the-authors.html
 AnVIL Book: Instructor Guide	28	03	2026	United States	jhudatascience.org/AnVIL_Book_Instructor_Guide/index.html
@@ -19487,8 +19519,12 @@ AnVIL Book: Molecular Phylogenetic Techniques	21	11	2026	Brazil	jhudatascience.o
 AnVIL Book: Molecular Phylogenetic Techniques	21	11	2026	Canada	jhudatascience.org/AnVIL_Phylogenetic-Techniques/phylogenetics-basics.html
 AnVIL Book: Molecular Phylogenetic Techniques	21	11	2026	Russia	jhudatascience.org/AnVIL_Phylogenetic-Techniques/index.html
 AnVIL Book: Molecular Phylogenetic Techniques	21	11	2026	Russia	jhudatascience.org/AnVIL_Phylogenetic-Techniques/introduction.html
+AnVIL Book: Molecular Phylogenetic Techniques	21	11	2026	Russia	jhudatascience.org/AnVIL_Phylogenetic-Techniques/phylogenetics-basics.html
+AnVIL Book: Molecular Phylogenetic Techniques	21	11	2026	Russia	jhudatascience.org/AnVIL_Phylogenetic-Techniques/rstudio.html
 AnVIL Book: Molecular Phylogenetic Techniques	21	11	2026	Russia	jhudatascience.org/AnVIL_Phylogenetic-Techniques/sign-in.html
 AnVIL Book: Molecular Phylogenetic Techniques	21	11	2026	Russia	jhudatascience.org/AnVIL_Phylogenetic-Techniques/the-neighbor-joining-method-of-tree-estimation.html
+AnVIL Book: Molecular Phylogenetic Techniques	21	11	2026	Russia	jhudatascience.org/AnVIL_Phylogenetic-Techniques/visualizing-trees-in-r.html
+AnVIL Book: Molecular Phylogenetic Techniques	21	11	2026	Singapore	jhudatascience.org/AnVIL_Phylogenetic-Techniques/
 AnVIL Book: Molecular Phylogenetic Techniques	21	11	2026	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/ancestral-state-reconstruction.html
 AnVIL Book: Molecular Phylogenetic Techniques	21	12	2023	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/why-do-we-align-sequences.html
 AnVIL Book: Molecular Phylogenetic Techniques	21	12	2024	Canada	jhudatascience.org/AnVIL_Phylogenetic-Techniques/creating-a-multiple-sequence-alignment.html
@@ -19794,6 +19830,11 @@ AnVIL Book: Molecular Phylogenetic Techniques	22	11	2025	Singapore	jhudatascienc
 AnVIL Book: Molecular Phylogenetic Techniques	22	11	2025	Singapore	jhudatascience.org/AnVIL_Phylogenetic-Techniques/the-neighbor-joining-method-of-tree-estimation.html
 AnVIL Book: Molecular Phylogenetic Techniques	22	11	2025	United Kingdom	jhudatascience.org/AnVIL_Phylogenetic-Techniques/index.html
 AnVIL Book: Molecular Phylogenetic Techniques	22	11	2025	United Kingdom	jhudatascience.org/AnVIL_Phylogenetic-Techniques/the-parsimony-method-of-tree-estimation.html
+AnVIL Book: Molecular Phylogenetic Techniques	22	11	2026	Mexico	jhudatascience.org/AnVIL_Phylogenetic-Techniques/the-parsimony-method-of-tree-estimation.html
+AnVIL Book: Molecular Phylogenetic Techniques	22	11	2026	Pakistan	jhudatascience.org/AnVIL_Phylogenetic-Techniques/finding-sequences-in-genbank.html
+AnVIL Book: Molecular Phylogenetic Techniques	22	11	2026	Singapore	jhudatascience.org/AnVIL_Phylogenetic-Techniques/adding-calibration-points-to-your-phylogenies.html
+AnVIL Book: Molecular Phylogenetic Techniques	22	11	2026	Singapore	jhudatascience.org/AnVIL_Phylogenetic-Techniques/what-is-a-network.html
+AnVIL Book: Molecular Phylogenetic Techniques	22	11	2026	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/what-sequences-should-i-choose.html
 AnVIL Book: Molecular Phylogenetic Techniques	22	12	2024	China	jhudatascience.org/AnVIL_Phylogenetic-Techniques/the-parsimony-method-of-tree-estimation.html
 AnVIL Book: Molecular Phylogenetic Techniques	22	12	2024	India	jhudatascience.org/AnVIL_Phylogenetic-Techniques/building-a-neighbor-joining-tree.html
 AnVIL Book: Molecular Phylogenetic Techniques	22	12	2024	India	jhudatascience.org/AnVIL_Phylogenetic-Techniques/downloading-the-sequences-from-genbank.html
@@ -20104,6 +20145,23 @@ AnVIL Book: Molecular Phylogenetic Techniques	23	11	2025	Singapore	jhudatascienc
 AnVIL Book: Molecular Phylogenetic Techniques	23	11	2025	South Africa	jhudatascience.org/AnVIL_Phylogenetic-Techniques/the-parsimony-method-of-tree-estimation.html
 AnVIL Book: Molecular Phylogenetic Techniques	23	11	2025	United Kingdom	jhudatascience.org/AnVIL_Phylogenetic-Techniques/the-parsimony-method-of-tree-estimation.html
 AnVIL Book: Molecular Phylogenetic Techniques	23	11	2025	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/ancestral-state-reconstruction.html
+AnVIL Book: Molecular Phylogenetic Techniques	23	11	2026	Australia	jhudatascience.org/AnVIL_Phylogenetic-Techniques/building-a-neighbor-joining-tree.html
+AnVIL Book: Molecular Phylogenetic Techniques	23	11	2026	Brazil	jhudatascience.org/AnVIL_Phylogenetic-Techniques/index.html
+AnVIL Book: Molecular Phylogenetic Techniques	23	11	2026	Iran	jhudatascience.org/AnVIL_Phylogenetic-Techniques/sign-in.html
+AnVIL Book: Molecular Phylogenetic Techniques	23	11	2026	Mexico	jhudatascience.org/AnVIL_Phylogenetic-Techniques/the-parsimony-method-of-tree-estimation.html
+AnVIL Book: Molecular Phylogenetic Techniques	23	11	2026	Peru	jhudatascience.org/AnVIL_Phylogenetic-Techniques/creating-a-multiple-sequence-alignment.html
+AnVIL Book: Molecular Phylogenetic Techniques	23	11	2026	Russia	jhudatascience.org/AnVIL_Phylogenetic-Techniques/adding-calibration-points-to-your-phylogenies.html
+AnVIL Book: Molecular Phylogenetic Techniques	23	11	2026	Russia	jhudatascience.org/AnVIL_Phylogenetic-Techniques/index.html
+AnVIL Book: Molecular Phylogenetic Techniques	23	11	2026	Russia	jhudatascience.org/AnVIL_Phylogenetic-Techniques/the-neighbor-joining-method-of-tree-estimation.html
+AnVIL Book: Molecular Phylogenetic Techniques	23	11	2026	Russia	jhudatascience.org/AnVIL_Phylogenetic-Techniques/what-is-maximum-likelihood.html
+AnVIL Book: Molecular Phylogenetic Techniques	23	11	2026	Singapore	jhudatascience.org/AnVIL_Phylogenetic-Techniques/ancestral-state-reconstruction.html
+AnVIL Book: Molecular Phylogenetic Techniques	23	11	2026	Singapore	jhudatascience.org/AnVIL_Phylogenetic-Techniques/create-a-workspace.html
+AnVIL Book: Molecular Phylogenetic Techniques	23	11	2026	Singapore	jhudatascience.org/AnVIL_Phylogenetic-Techniques/what-sequences-should-i-choose.html
+AnVIL Book: Molecular Phylogenetic Techniques	23	11	2026	South Korea	jhudatascience.org/AnVIL_Phylogenetic-Techniques/the-neighbor-joining-method-of-tree-estimation.htm
+AnVIL Book: Molecular Phylogenetic Techniques	23	11	2026	South Korea	jhudatascience.org/AnVIL_Phylogenetic-Techniques/the-neighbor-joining-method-of-tree-estimation.html
+AnVIL Book: Molecular Phylogenetic Techniques	23	11	2026	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/ancestral-state-reconstruction.html
+AnVIL Book: Molecular Phylogenetic Techniques	23	11	2026	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/the-parsimony-method-of-tree-estimation.html
+AnVIL Book: Molecular Phylogenetic Techniques	23	11	2026	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/visualizing-trees-in-r.html
 AnVIL Book: Molecular Phylogenetic Techniques	23	12	2024	Canada	jhudatascience.org/AnVIL_Phylogenetic-Techniques/downloading-the-sequences-from-genbank.html
 AnVIL Book: Molecular Phylogenetic Techniques	23	12	2024	Canada	jhudatascience.org/AnVIL_Phylogenetic-Techniques/why-do-we-align-sequences.html
 AnVIL Book: Molecular Phylogenetic Techniques	23	12	2024	Italy	jhudatascience.org/AnVIL_Phylogenetic-Techniques/creating-a-multiple-sequence-alignment.html
@@ -20446,6 +20504,17 @@ AnVIL Book: Molecular Phylogenetic Techniques	24	11	2025	Singapore	jhudatascienc
 AnVIL Book: Molecular Phylogenetic Techniques	24	11	2025	United Kingdom	jhudatascience.org/AnVIL_Phylogenetic-Techniques/the-parsimony-method-of-tree-estimation.html
 AnVIL Book: Molecular Phylogenetic Techniques	24	11	2025	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/finding-sequences-in-genbank.html
 AnVIL Book: Molecular Phylogenetic Techniques	24	11	2025	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/the-parsimony-method-of-tree-estimation.html
+AnVIL Book: Molecular Phylogenetic Techniques	24	11	2026	Brazil	jhudatascience.org/AnVIL_Phylogenetic-Techniques/downloading-the-sequences-from-genbank.html
+AnVIL Book: Molecular Phylogenetic Techniques	24	11	2026	Philippines	jhudatascience.org/AnVIL_Phylogenetic-Techniques/building-a-neighbor-joining-tree.html
+AnVIL Book: Molecular Phylogenetic Techniques	24	11	2026	Philippines	jhudatascience.org/AnVIL_Phylogenetic-Techniques/what-is-maximum-likelihood.html
+AnVIL Book: Molecular Phylogenetic Techniques	24	11	2026	Singapore	jhudatascience.org/AnVIL_Phylogenetic-Techniques/adding-calibration-points-to-your-phylogenies.html
+AnVIL Book: Molecular Phylogenetic Techniques	24	11	2026	Singapore	jhudatascience.org/AnVIL_Phylogenetic-Techniques/finding-sequences-in-genbank.html
+AnVIL Book: Molecular Phylogenetic Techniques	24	11	2026	Singapore	jhudatascience.org/AnVIL_Phylogenetic-Techniques/the-neighbor-joining-method-of-tree-estimation.html
+AnVIL Book: Molecular Phylogenetic Techniques	24	11	2026	Singapore	jhudatascience.org/AnVIL_Phylogenetic-Techniques/the-parsimony-method-of-tree-estimation.html
+AnVIL Book: Molecular Phylogenetic Techniques	24	11	2026	United Kingdom	jhudatascience.org/AnVIL_Phylogenetic-Techniques/ancestral-state-reconstruction.html
+AnVIL Book: Molecular Phylogenetic Techniques	24	11	2026	United Kingdom	jhudatascience.org/AnVIL_Phylogenetic-Techniques/estimating-a-tree-using-maximum-likelihood.html
+AnVIL Book: Molecular Phylogenetic Techniques	24	11	2026	United Kingdom	jhudatascience.org/AnVIL_Phylogenetic-Techniques/index.html
+AnVIL Book: Molecular Phylogenetic Techniques	24	11	2026	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/ancestral-state-reconstruction.html
 AnVIL Book: Molecular Phylogenetic Techniques	24	12	2024	Taiwan	jhudatascience.org/AnVIL_Phylogenetic-Techniques/visualizing-trees-in-r.html
 AnVIL Book: Molecular Phylogenetic Techniques	24	12	2025	Canada	jhudatascience.org/AnVIL_Phylogenetic-Techniques/what-is-maximum-likelihood.html
 AnVIL Book: Molecular Phylogenetic Techniques	24	12	2025	Estonia	jhudatascience.org/AnVIL_Phylogenetic-Techniques/ancestral-state-reconstruction.html
@@ -20759,6 +20828,11 @@ AnVIL Book: Molecular Phylogenetic Techniques	25	11	2025	United States	jhudatasc
 AnVIL Book: Molecular Phylogenetic Techniques	25	11	2025	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/the-parsimony-method-of-tree-estimation.html
 AnVIL Book: Molecular Phylogenetic Techniques	25	11	2025	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/visualizing-trees-in-r.html
 AnVIL Book: Molecular Phylogenetic Techniques	25	11	2025	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/what-is-a-time-tree.html
+AnVIL Book: Molecular Phylogenetic Techniques	25	11	2026	Brazil	jhudatascience.org/AnVIL_Phylogenetic-Techniques/ancestral-state-reconstruction.html
+AnVIL Book: Molecular Phylogenetic Techniques	25	11	2026	Czechia	jhudatascience.org/AnVIL_Phylogenetic-Techniques/building-a-neighbor-joining-tree.html
+AnVIL Book: Molecular Phylogenetic Techniques	25	11	2026	Czechia	jhudatascience.org/AnVIL_Phylogenetic-Techniques/visualizing-trees-in-r.html
+AnVIL Book: Molecular Phylogenetic Techniques	25	11	2026	Philippines	jhudatascience.org/AnVIL_Phylogenetic-Techniques/building-a-neighbor-joining-tree.html
+AnVIL Book: Molecular Phylogenetic Techniques	25	11	2026	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/ancestral-state-reconstruction.html
 AnVIL Book: Molecular Phylogenetic Techniques	25	12	2024	Bangladesh	jhudatascience.org/AnVIL_Phylogenetic-Techniques/downloading-the-sequences-from-genbank.html
 AnVIL Book: Molecular Phylogenetic Techniques	25	12	2024	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/adding-calibration-points-to-your-phylogenies.html
 AnVIL Book: Molecular Phylogenetic Techniques	25	12	2024	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/ancestral-state-reconstruction.html
@@ -21064,6 +21138,9 @@ AnVIL Book: Molecular Phylogenetic Techniques	26	11	2025	United Kingdom	jhudatas
 AnVIL Book: Molecular Phylogenetic Techniques	26	11	2025	United Kingdom	jhudatascience.org/AnVIL_Phylogenetic-Techniques/the-parsimony-method-of-tree-estimation.html
 AnVIL Book: Molecular Phylogenetic Techniques	26	11	2025	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/downloading-the-sequences-from-genbank.html
 AnVIL Book: Molecular Phylogenetic Techniques	26	11	2025	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/finding-sequences-in-genbank.html
+AnVIL Book: Molecular Phylogenetic Techniques	26	11	2026	Canada	jhudatascience.org/AnVIL_Phylogenetic-Techniques/estimating-a-tree-using-maximum-likelihood.html
+AnVIL Book: Molecular Phylogenetic Techniques	26	11	2026	Singapore	jhudatascience.org/AnVIL_Phylogenetic-Techniques/finding-sequences-in-genbank.html
+AnVIL Book: Molecular Phylogenetic Techniques	26	11	2026	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/the-parsimony-method-of-tree-estimation.html
 AnVIL Book: Molecular Phylogenetic Techniques	26	12	2024	China	jhudatascience.org/AnVIL_Phylogenetic-Techniques/adding-calibration-points-to-your-phylogenies.html
 AnVIL Book: Molecular Phylogenetic Techniques	26	12	2024	Hong Kong	jhudatascience.org/AnVIL_Phylogenetic-Techniques/building-a-parsimony-tree.html
 AnVIL Book: Molecular Phylogenetic Techniques	26	12	2024	Malaysia	jhudatascience.org/AnVIL_Phylogenetic-Techniques/why-do-we-align-sequences.html
@@ -21400,6 +21477,21 @@ AnVIL Book: Molecular Phylogenetic Techniques	27	11	2025	United Kingdom	jhudatas
 AnVIL Book: Molecular Phylogenetic Techniques	27	11	2025	United Kingdom	jhudatascience.org/AnVIL_Phylogenetic-Techniques/the-parsimony-method-of-tree-estimation.html
 AnVIL Book: Molecular Phylogenetic Techniques	27	11	2025	United Kingdom	jhudatascience.org/AnVIL_Phylogenetic-Techniques/what-sequences-should-i-choose.html
 AnVIL Book: Molecular Phylogenetic Techniques	27	11	2025	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/what-is-maximum-likelihood.html
+AnVIL Book: Molecular Phylogenetic Techniques	27	11	2026	Argentina	jhudatascience.org/AnVIL_Phylogenetic-Techniques/ancestral-state-reconstruction.html
+AnVIL Book: Molecular Phylogenetic Techniques	27	11	2026	Denmark	jhudatascience.org/AnVIL_Phylogenetic-Techniques/creating-a-multiple-sequence-alignment.html
+AnVIL Book: Molecular Phylogenetic Techniques	27	11	2026	Denmark	jhudatascience.org/AnVIL_Phylogenetic-Techniques/downloading-the-sequences-from-genbank.html
+AnVIL Book: Molecular Phylogenetic Techniques	27	11	2026	Denmark	jhudatascience.org/AnVIL_Phylogenetic-Techniques/phylogenetics-basics.html
+AnVIL Book: Molecular Phylogenetic Techniques	27	11	2026	Denmark	jhudatascience.org/AnVIL_Phylogenetic-Techniques/visualizing-phylogenetic-networks.html
+AnVIL Book: Molecular Phylogenetic Techniques	27	11	2026	Denmark	jhudatascience.org/AnVIL_Phylogenetic-Techniques/visualizing-trees-in-r.html
+AnVIL Book: Molecular Phylogenetic Techniques	27	11	2026	Denmark	jhudatascience.org/AnVIL_Phylogenetic-Techniques/what-is-a-network.html
+AnVIL Book: Molecular Phylogenetic Techniques	27	11	2026	Greece	jhudatascience.org/AnVIL_Phylogenetic-Techniques/building-a-neighbor-joining-tree.html
+AnVIL Book: Molecular Phylogenetic Techniques	27	11	2026	Pakistan	jhudatascience.org/AnVIL_Phylogenetic-Techniques/finding-sequences-in-genbank.html
+AnVIL Book: Molecular Phylogenetic Techniques	27	11	2026	Sweden	jhudatascience.org/AnVIL_Phylogenetic-Techniques/index.html
+AnVIL Book: Molecular Phylogenetic Techniques	27	11	2026	Sweden	jhudatascience.org/AnVIL_Phylogenetic-Techniques/introduction.html
+AnVIL Book: Molecular Phylogenetic Techniques	27	11	2026	Sweden	jhudatascience.org/AnVIL_Phylogenetic-Techniques/phylogenetics-basics.html
+AnVIL Book: Molecular Phylogenetic Techniques	27	11	2026	Sweden	jhudatascience.org/AnVIL_Phylogenetic-Techniques/visualizing-trees-in-r.html
+AnVIL Book: Molecular Phylogenetic Techniques	27	11	2026	Sweden	jhudatascience.org/AnVIL_Phylogenetic-Techniques/what-is-maximum-likelihood.html
+AnVIL Book: Molecular Phylogenetic Techniques	27	11	2026	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/the-neighbor-joining-method-of-tree-estimation.html
 AnVIL Book: Molecular Phylogenetic Techniques	27	12	2024	China	jhudatascience.org/AnVIL_Phylogenetic-Techniques/adding-calibration-points-to-your-phylogenies.html
 AnVIL Book: Molecular Phylogenetic Techniques	27	12	2024	China	jhudatascience.org/AnVIL_Phylogenetic-Techniques/the-neighbor-joining-method-of-tree-estimation.html
 AnVIL Book: Molecular Phylogenetic Techniques	27	12	2024	Pakistan	jhudatascience.org/AnVIL_Phylogenetic-Techniques/the-neighbor-joining-method-of-tree-estimation.html
@@ -21777,6 +21869,9 @@ AnVIL Book: Molecular Phylogenetic Techniques	28	11	2025	Singapore	jhudatascienc
 AnVIL Book: Molecular Phylogenetic Techniques	28	11	2025	United Kingdom	jhudatascience.org/AnVIL_Phylogenetic-Techniques/the-parsimony-method-of-tree-estimation.html
 AnVIL Book: Molecular Phylogenetic Techniques	28	11	2025	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/building-a-neighbor-joining-tree.html
 AnVIL Book: Molecular Phylogenetic Techniques	28	11	2025	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/building-a-parsimony-tree.html
+AnVIL Book: Molecular Phylogenetic Techniques	28	11	2026	Armenia	jhudatascience.org/AnVIL_Phylogenetic-Techniques/estimating-a-tree-using-maximum-likelihood.html
+AnVIL Book: Molecular Phylogenetic Techniques	28	11	2026	Pakistan	jhudatascience.org/AnVIL_Phylogenetic-Techniques/finding-sequences-in-genbank.html
+AnVIL Book: Molecular Phylogenetic Techniques	28	11	2026	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/what-sequences-should-i-choose.html
 AnVIL Book: Molecular Phylogenetic Techniques	28	12	2023	Japan	jhudatascience.org/AnVIL_Phylogenetic-Techniques/more-phylogenetics-basics.html
 AnVIL Book: Molecular Phylogenetic Techniques	28	12	2023	Peru	jhudatascience.org/AnVIL_Phylogenetic-Techniques/building-a-neighbor-joining-tree.html
 AnVIL Book: Molecular Phylogenetic Techniques	28	12	2024	Canada	jhudatascience.org/AnVIL_Phylogenetic-Techniques/more-phylogenetics-basics.html
@@ -22227,69 +22322,6 @@ AnVIL Book: Molecular Phylogenetic Techniques	30	03	2026	Mexico	jhudatascience.o
 AnVIL Book: Molecular Phylogenetic Techniques	30	03	2026	Panama	jhudatascience.org/AnVIL_Phylogenetic-Techniques/building-a-neighbor-joining-tree.html
 AnVIL Book: Molecular Phylogenetic Techniques	30	03	2026	Singapore	jhudatascience.org/AnVIL_Phylogenetic-Techniques/adding-calibration-points-to-your-phylogenies.html
 AnVIL Book: Molecular Phylogenetic Techniques	30	03	2026	Singapore	jhudatascience.org/AnVIL_Phylogenetic-Techniques/what-is-a-time-tree.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	03	2026	United Kingdom	jhudatascience.org/AnVIL_Phylogenetic-Techniques/adding-calibration-points-to-your-phylogenies.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	03	2026	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/building-a-parsimony-tree.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	03	2026	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/estimating-a-tree-using-maximum-likelihood.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	03	2026	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/visualizing-trees-in-r.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2024	China	jhudatascience.org/AnVIL_Phylogenetic-Techniques/building-a-neighbor-joining-tree.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2024	China	jhudatascience.org/AnVIL_Phylogenetic-Techniques/estimating-a-tree-using-maximum-likelihood.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2024	France	jhudatascience.org/AnVIL_Phylogenetic-Techniques/creating-a-multiple-sequence-alignment.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2024	France	jhudatascience.org/AnVIL_Phylogenetic-Techniques/downloading-the-sequences-from-genbank.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2024	France	jhudatascience.org/AnVIL_Phylogenetic-Techniques/estimating-a-tree-using-maximum-likelihood.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2024	France	jhudatascience.org/AnVIL_Phylogenetic-Techniques/finding-sequences-in-genbank.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2024	France	jhudatascience.org/AnVIL_Phylogenetic-Techniques/phylogenetics-basics.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2024	France	jhudatascience.org/AnVIL_Phylogenetic-Techniques/visualizing-trees-in-r.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2024	France	jhudatascience.org/AnVIL_Phylogenetic-Techniques/what-is-maximum-likelihood.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2024	France	jhudatascience.org/AnVIL_Phylogenetic-Techniques/what-sequences-should-i-choose.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2024	France	jhudatascience.org/AnVIL_Phylogenetic-Techniques/why-do-we-align-sequences.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2024	India	jhudatascience.org/AnVIL_Phylogenetic-Techniques/building-a-neighbor-joining-tree.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2024	India	jhudatascience.org/AnVIL_Phylogenetic-Techniques/the-neighbor-joining-method-of-tree-estimation.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2024	United Kingdom	jhudatascience.org/AnVIL_Phylogenetic-Techniques/visualizing-trees-in-r.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2024	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/ancestral-state-reconstruction.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2025	Belgium	jhudatascience.org/AnVIL_Phylogenetic-Techniques/visualizing-trees-in-r.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2026	China	jhudatascience.org/AnVIL_Phylogenetic-Techniques/adding-calibration-points-to-your-phylogenies.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2026	China	jhudatascience.org/AnVIL_Phylogenetic-Techniques/ancestral-state-reconstruction.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2026	China	jhudatascience.org/AnVIL_Phylogenetic-Techniques/downloading-the-sequences-from-genbank.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2026	China	jhudatascience.org/AnVIL_Phylogenetic-Techniques/index.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2026	China	jhudatascience.org/AnVIL_Phylogenetic-Techniques/visualizing-phylogenetic-networks.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2026	China	jhudatascience.org/AnVIL_Phylogenetic-Techniques/what-is-a-network.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2026	China	jhudatascience.org/AnVIL_Phylogenetic-Techniques/what-is-a-time-tree.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2026	Moldova	jhudatascience.org/AnVIL_Phylogenetic-Techniques/what-sequences-should-i-choose.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2026	Singapore	jhudatascience.org/AnVIL_Phylogenetic-Techniques/ancestral-state-reconstruction.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2026	Singapore	jhudatascience.org/AnVIL_Phylogenetic-Techniques/visualizing-trees-in-r.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2026	Singapore	jhudatascience.org/AnVIL_Phylogenetic-Techniques/what-is-a-network.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2026	Singapore	jhudatascience.org/AnVIL_Phylogenetic-Techniques/what-is-a-time-tree.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2026	Singapore	jhudatascience.org/AnVIL_Phylogenetic-Techniques/what-sequences-should-i-choose.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2026	United Kingdom	jhudatascience.org/AnVIL_Phylogenetic-Techniques/adding-calibration-points-to-your-phylogenies.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2026	United Kingdom	jhudatascience.org/AnVIL_Phylogenetic-Techniques/index.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2026	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/adding-calibration-points-to-your-phylogenies.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	04	2026	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/ancestral-state-reconstruction.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	05	2023	India	jhudatascience.org/AnVIL_Phylogenetic-Techniques/building-a-neighbor-joining-tree.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	05	2023	India	jhudatascience.org/AnVIL_Phylogenetic-Techniques/the-neighbor-joining-method-of-tree-estimation.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	05	2024	Singapore	jhudatascience.org/AnVIL_Phylogenetic-Techniques/the-neighbor-joining-method-of-tree-estimation.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	05	2024	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/building-a-neighbor-joining-tree.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	05	2024	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/downloading-the-sequences-from-genbank.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	05	2025	Australia	jhudatascience.org/AnVIL_Phylogenetic-Techniques/adding-calibration-points-to-your-phylogenies.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	05	2025	Australia	jhudatascience.org/AnVIL_Phylogenetic-Techniques/estimating-a-tree-using-maximum-likelihood.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	05	2025	China	jhudatascience.org/AnVIL_Phylogenetic-Techniques/create-a-workspace.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	05	2025	China	jhudatascience.org/AnVIL_Phylogenetic-Techniques/downloading-the-sequences-from-genbank.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	05	2025	China	jhudatascience.org/AnVIL_Phylogenetic-Techniques/index.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	05	2025	China	jhudatascience.org/AnVIL_Phylogenetic-Techniques/introduction.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	05	2025	China	jhudatascience.org/AnVIL_Phylogenetic-Techniques/phylogenetics-basics.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	05	2025	China	jhudatascience.org/AnVIL_Phylogenetic-Techniques/rstudio.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	05	2025	China	jhudatascience.org/AnVIL_Phylogenetic-Techniques/sign-in.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	05	2025	India	jhudatascience.org/AnVIL_Phylogenetic-Techniques/the-neighbor-joining-method-of-tree-estimation.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	05	2025	Japan	jhudatascience.org/AnVIL_Phylogenetic-Techniques/creating-a-multiple-sequence-alignment.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	05	2025	Japan	jhudatascience.org/AnVIL_Phylogenetic-Techniques/estimating-a-tree-using-maximum-likelihood.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	05	2025	Japan	jhudatascience.org/AnVIL_Phylogenetic-Techniques/rstudio.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	05	2025	Japan	jhudatascience.org/AnVIL_Phylogenetic-Techniques/visualizing-trees-in-r.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	05	2025	Mexico	jhudatascience.org/AnVIL_Phylogenetic-Techniques/estimating-a-tree-using-maximum-likelihood.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	05	2025	Saudi Arabia	jhudatascience.org/AnVIL_Phylogenetic-Techniques/ancestral-state-reconstruction.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	05	2025	Taiwan	jhudatascience.org/AnVIL_Phylogenetic-Techniques/visualizing-trees-in-r.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	05	2025	United States	jhudatascience.org/AnVIL_Phylogenetic-Techniques/ancestral-state-reconstruction.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	05	2026	India	jhudatascience.org/AnVIL_Phylogenetic-Techniques/index.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	05	2026	India	jhudatascience.org/AnVIL_Phylogenetic-Techniques/visualizing-trees-in-r.html
-AnVIL Book: Molecular Phylogenetic Techniques	30	05	2026	Japan	jhudatascience.org/AnVIL_Phylogenetic-Techniques/ancestral-state-reconstruction.html
 AnVIL Book: SRA Data	01	04	2024	United States	hutchdatascience.org/AnVIL_SRA_Data/
 AnVIL Book: SRA Data	01	05	2024	China	hutchdatascience.org/AnVIL_SRA_Data/
 AnVIL Book: SRA Data	01	06	2026	Singapore	hutchdatascience.org/AnVIL_SRA_Data/customize-samples.html
@@ -22511,6 +22543,7 @@ AnVIL Book: SRA Data	22	05	2025	United States	hutchdatascience.org/AnVIL_SRA_Dat
 AnVIL Book: SRA Data	22	05	2025	United States	hutchdatascience.org/AnVIL_SRA_Data/quick-start.html
 AnVIL Book: SRA Data	22	05	2026	Singapore	hutchdatascience.org/AnVIL_SRA_Data/customize-samples.html
 AnVIL Book: SRA Data	22	08	2024	United States	hutchdatascience.org/AnVIL_SRA_Data/
+AnVIL Book: SRA Data	22	11	2026	United States	hutchdatascience.org/AnVIL_SRA_Data/quick-start.html
 AnVIL Book: SRA Data	23	02	2026	China	hutchdatascience.org/AnVIL_SRA_Data/
 AnVIL Book: SRA Data	23	06	2023	United States	hutchdatascience.org/AnVIL_SRA_Data/customize-samples.html
 AnVIL Book: SRA Data	23	06	2026	Indonesia	hutchdatascience.org/AnVIL_SRA_Data/customize-samples.html
@@ -23894,6 +23927,8 @@ AnVIL Collection	22	07	2025	United States	hutchdatascience.org/AnVIL_Collection/
 AnVIL Collection	22	08	2024	United States	hutchdatascience.org/AnVIL_Collection/
 AnVIL Collection	22	09	2025	United States	hutchdatascience.org/AnVIL_Collection/
 AnVIL Collection	22	10	2025	United States	hutchdatascience.org/AnVIL_Collection/
+AnVIL Collection	22	11	2026	Singapore	hutchdatascience.org/AnVIL_Collection/
+AnVIL Collection	22	11	2026	Singapore	hutchdatascience.org/AnVIL_Collection/index.html
 AnVIL Collection	22	12	2025	China	hutchdatascience.org/AnVIL_Collection/index.html
 AnVIL Collection	23	02	2025	United States	hutchdatascience.org/AnVIL_Collection/
 AnVIL Collection	23	03	2026	United States	hutchdatascience.org/AnVIL_Collection/
@@ -23926,6 +23961,7 @@ AnVIL Collection	24	09	2025	United States	hutchdatascience.org/AnVIL_Collection/
 AnVIL Collection	24	10	2024	Netherlands	hutchdatascience.org/AnVIL_Collection/
 AnVIL Collection	24	10	2024	United States	hutchdatascience.org/AnVIL_Collection/
 AnVIL Collection	24	10	2024	United States	hutchdatascience.org/AnVIL_Collection/youtube-videos.html
+AnVIL Collection	24	11	2026	United Kingdom	hutchdatascience.org/AnVIL_Collection/
 AnVIL Collection	24	12	2025	Australia	hutchdatascience.org/AnVIL_Collection/
 AnVIL Collection	24	12	2025	China	hutchdatascience.org/AnVIL_Collection/index.html
 AnVIL Collection	24	12	2025	China	hutchdatascience.org/AnVIL_Collection/session-info.html
@@ -24380,6 +24416,8 @@ AnVIL_Book_WDL	23	08	2026	Singapore	jhudatascience.org/AnVIL_Book_WDL/review-wor
 AnVIL_Book_WDL	23	09	2026	United States	jhudatascience.org/AnVIL_Book_WDL/customize-docker.html
 AnVIL_Book_WDL	23	10	2026	United States	jhudatascience.org/AnVIL_Book_WDL/customize-docker.html
 AnVIL_Book_WDL	23	11	2025	Brazil	jhudatascience.org/AnVIL_Book_WDL/
+AnVIL_Book_WDL	23	11	2026	Singapore	jhudatascience.org/AnVIL_Book_WDL/customize-docker.html
+AnVIL_Book_WDL	23	11	2026	United States	jhudatascience.org/AnVIL_Book_WDL/customize-docker.html
 AnVIL_Book_WDL	24	01	2026	China	jhudatascience.org/AnVIL_Book_WDL/
 AnVIL_Book_WDL	24	01	2026	China	jhudatascience.org/AnVIL_Book_WDL/about-the-authors.html
 AnVIL_Book_WDL	24	02	2026	China	jhudatascience.org/AnVIL_Book_WDL/about-the-authors.html
@@ -24419,6 +24457,7 @@ AnVIL_Book_WDL	25	11	2025	Argentina	jhudatascience.org/AnVIL_Book_WDL/write-wdl.
 AnVIL_Book_WDL	25	11	2025	China	jhudatascience.org/AnVIL_Book_WDL/
 AnVIL_Book_WDL	25	11	2025	Singapore	jhudatascience.org/AnVIL_Book_WDL/
 AnVIL_Book_WDL	25	11	2025	Singapore	jhudatascience.org/AnVIL_Book_WDL/write-wdl.html
+AnVIL_Book_WDL	25	11	2026	United States	jhudatascience.org/AnVIL_Book_WDL/customize-docker.html
 AnVIL_Book_WDL	25	12	2025	China	jhudatascience.org/AnVIL_Book_WDL/
 AnVIL_Book_WDL	25	12	2025	China	jhudatascience.org/AnVIL_Book_WDL/write-wdl.html
 AnVIL_Book_WDL	26	01	2026	China	jhudatascience.org/AnVIL_Book_WDL/
@@ -24754,6 +24793,9 @@ Data_on_AnVIL	21	11	2025	China	hutchdatascience.org/Data_on_AnVIL/link to person
 Data_on_AnVIL	21	11	2025	Singapore	hutchdatascience.org/Data_on_AnVIL/about-the-authors.html
 Data_on_AnVIL	21	11	2025	Singapore	hutchdatascience.org/Data_on_AnVIL/customize-samples.html
 Data_on_AnVIL	21	11	2025	Singapore	hutchdatascience.org/Data_on_AnVIL/link to personal website
+Data_on_AnVIL	21	11	2026	Argentina	hutchdatascience.org/Data_on_AnVIL/link to personal website
+Data_on_AnVIL	21	11	2026	Singapore	hutchdatascience.org/Data_on_AnVIL/importing-geo.html
+Data_on_AnVIL	21	11	2026	Singapore	hutchdatascience.org/Data_on_AnVIL/link to personal website
 Data_on_AnVIL	22	01	2026	China	hutchdatascience.org/Data_on_AnVIL/give-us-feedback.html
 Data_on_AnVIL	22	01	2026	China	hutchdatascience.org/Data_on_AnVIL/introduction.html
 Data_on_AnVIL	22	01	2026	China	hutchdatascience.org/Data_on_AnVIL/uploading-cloud.html
@@ -24761,9 +24803,22 @@ Data_on_AnVIL	22	03	2026	Singapore	hutchdatascience.org/Data_on_AnVIL/introducti
 Data_on_AnVIL	22	03	2026	Singapore	hutchdatascience.org/Data_on_AnVIL/uploading-local-computer.html
 Data_on_AnVIL	22	09	2026	United States	hutchdatascience.org/Data_on_AnVIL/importing-sra.html
 Data_on_AnVIL	22	10	2026	Singapore	hutchdatascience.org/Data_on_AnVIL/anvil-data-library.html
+Data_on_AnVIL	22	11	2026	Singapore	hutchdatascience.org/Data_on_AnVIL/importing-geo.html
 Data_on_AnVIL	23	06	2026	United States	hutchdatascience.org/Data_on_AnVIL/
 Data_on_AnVIL	23	06	2026	United States	hutchdatascience.org/Data_on_AnVIL/uploading-cloud.html
 Data_on_AnVIL	23	10	2026	Singapore	hutchdatascience.org/Data_on_AnVIL/customize-samples.html
+Data_on_AnVIL	23	11	2026	Kazakhstan	hutchdatascience.org/Data_on_AnVIL/data-announcements.html
+Data_on_AnVIL	23	11	2026	Singapore	hutchdatascience.org/Data_on_AnVIL/
+Data_on_AnVIL	23	11	2026	Singapore	hutchdatascience.org/Data_on_AnVIL/about-the-authors.html
+Data_on_AnVIL	23	11	2026	Singapore	hutchdatascience.org/Data_on_AnVIL/accessing-dbgap.html
+Data_on_AnVIL	23	11	2026	Singapore	hutchdatascience.org/Data_on_AnVIL/give-us-feedback.html
+Data_on_AnVIL	23	11	2026	Singapore	hutchdatascience.org/Data_on_AnVIL/importing-geo.html
+Data_on_AnVIL	23	11	2026	Singapore	hutchdatascience.org/Data_on_AnVIL/importing-sra.html
+Data_on_AnVIL	23	11	2026	Singapore	hutchdatascience.org/Data_on_AnVIL/index.html
+Data_on_AnVIL	23	11	2026	Singapore	hutchdatascience.org/Data_on_AnVIL/introduction.html
+Data_on_AnVIL	23	11	2026	Singapore	hutchdatascience.org/Data_on_AnVIL/references.html
+Data_on_AnVIL	23	11	2026	Singapore	hutchdatascience.org/Data_on_AnVIL/uploading-cloud.html
+Data_on_AnVIL	23	11	2026	Singapore	hutchdatascience.org/Data_on_AnVIL/uploading-hpc.html
 Data_on_AnVIL	24	06	2026	United States	hutchdatascience.org/Data_on_AnVIL/uploading-cloud.html
 Data_on_AnVIL	24	09	2026	Singapore	hutchdatascience.org/Data_on_AnVIL/anvil-dataset-catalog.html
 Data_on_AnVIL	24	10	2026	Singapore	hutchdatascience.org/Data_on_AnVIL/introduction.html
@@ -24798,6 +24853,7 @@ Data_on_AnVIL	27	07	2026	Singapore	hutchdatascience.org/Data_on_AnVIL/index.html
 Data_on_AnVIL	27	07	2026	Singapore	hutchdatascience.org/Data_on_AnVIL/references.html
 Data_on_AnVIL	27	08	2026	Singapore	hutchdatascience.org/Data_on_AnVIL/gsutil-local-to-cloud.html
 Data_on_AnVIL	27	09	2026	Singapore	hutchdatascience.org/Data_on_AnVIL/uploading-hpc.html
+Data_on_AnVIL	27	11	2026	Singapore	hutchdatascience.org/Data_on_AnVIL/uploading-local-computer.html
 Data_on_AnVIL	28	04	2026	United States	hutchdatascience.org/Data_on_AnVIL/
 Data_on_AnVIL	28	04	2026	United States	hutchdatascience.org/Data_on_AnVIL/index.html
 Data_on_AnVIL	28	04	2026	United States	hutchdatascience.org/Data_on_AnVIL/introduction.html
@@ -24811,6 +24867,7 @@ Data_on_AnVIL	28	07	2026	United States	hutchdatascience.org/Data_on_AnVIL/introd
 Data_on_AnVIL	28	07	2026	United States	hutchdatascience.org/Data_on_AnVIL/references.html
 Data_on_AnVIL	28	07	2026	United States	hutchdatascience.org/Data_on_AnVIL/uploading-cloud.html
 Data_on_AnVIL	28	08	2026	Singapore	hutchdatascience.org/Data_on_AnVIL/gsutil-local-to-cloud.html
+Data_on_AnVIL	28	11	2026	Singapore	hutchdatascience.org/Data_on_AnVIL/uploading-hpc.html
 Data_on_AnVIL	29	06	2026	Qatar	hutchdatascience.org/Data_on_AnVIL/uploading-cloud.html
 Data_on_AnVIL	29	06	2026	Singapore	hutchdatascience.org/Data_on_AnVIL/customize-samples.html
 Data_on_AnVIL	29	06	2026	Singapore	hutchdatascience.org/Data_on_AnVIL/gsutil-local-to-cloud.html
